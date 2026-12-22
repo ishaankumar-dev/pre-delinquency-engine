@@ -25,7 +25,7 @@ Precision and recall are for the "will default" class. About 20% of customers ar
 ## Run it
 
 ```bash
-git clone https://github.com/IshaanMogs/pre-delinquency-engine.git
+git clone https://github.com/ishaankumar-dev/pre-delinquency-engine.git
 cd pre-delinquency-engine
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
